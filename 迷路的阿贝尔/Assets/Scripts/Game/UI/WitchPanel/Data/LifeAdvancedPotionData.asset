@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af60eb1fc90fe9f4ca970fce992e3af8, type: 3}
+  m_Name: LifeAdvancedPotionData
+  m_EditorClassIdentifier: 
+  potionName: "\u9AD8\u7EA7\u751F\u547D\u836F\u6C34"
+  potionSprite: {fileID: 3391099708441930465, guid: 84f5d586479e99a4d8e3dd4822848edf, type: 3}
+  price: 100
+  Infomation: "\u68EE\u6797\u5973\u5DEB\u7684\u5F97\u610F\u4F5C\u54C1\uFF0C\u9AD8\u7EA7\u751F\u547D\u836F\u6C34\uFF0C\u80FD\u591F\u56DE\u590D\u5927\u91CF\u7684\u751F\u547D\u503C"

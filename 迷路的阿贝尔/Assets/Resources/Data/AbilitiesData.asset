@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc1dd1e19cb8a14b99de9278cd217b9, type: 3}
+  m_Name: AbilitiesData
+  m_EditorClassIdentifier: 
+  abilities:
+  - name: "\u80FD\u529B1"
+    sprite: {fileID: -1268128901, guid: 89e33a22810443b4f8be8eaae69cf926, type: 3}
+    info: "\u8FD9\u662F\u80FD\u529B1"
+  - name: "\u80FD\u529B2"
+    sprite: {fileID: 2024124188, guid: 89e33a22810443b4f8be8eaae69cf926, type: 3}
+    info: "\u8FD9\u662F\u80FD\u529B2"
+  - name: "\u80FD\u529B3"
+    sprite: {fileID: -323897922, guid: 89e33a22810443b4f8be8eaae69cf926, type: 3}
+    info: "\u8FD9\u662F\u80FD\u529B3"
+  - name: "\u80FD\u529B4"
+    sprite: {fileID: 684661502, guid: 89e33a22810443b4f8be8eaae69cf926, type: 3}
+    info: "\u8FD9\u662F\u80FD\u529B4"
+  - name: "\u80FD\u529B5"
+    sprite: {fileID: 1976780909, guid: 89e33a22810443b4f8be8eaae69cf926, type: 3}
+    info: "\u8FD9\u662F\u80FD\u529B5"
+  - name: "\u80FD\u529B6"
+    sprite: {fileID: -1663162618, guid: 89e33a22810443b4f8be8eaae69cf926, type: 3}
+    info: "\u8FD9\u662F\u80FD\u529B6"
+  - name: "\u80FD\u529B7"
+    sprite: {fileID: 1201492720, guid: 89e33a22810443b4f8be8eaae69cf926, type: 3}
+    info: "\u8FD9\u662F\u80FD\u529B7"
+  - name: "\u80FD\u529B8"
+    sprite: {fileID: -1714227286, guid: 89e33a22810443b4f8be8eaae69cf926, type: 3}
+    info: "\u8FD9\u662F\u80FD\u529B8"

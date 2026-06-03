@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Attack
+  - Enemy
+  - Ground
+  - LoadScene
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Player
+  - Enemy
+  - NPC
+  - MeleeAttack
+  - RangedAttack
+  - EventTrigger
+  - EnemyAttack
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BackGround
+    uniqueID: 3541336723
+    locked: 0
+  - name: Platform
+    uniqueID: 2203581697
+    locked: 0
+  - name: Enemy
+    uniqueID: 2985338613
+    locked: 0
+  - name: NPC
+    uniqueID: 3386134723
+    locked: 0
+  - name: Player
+    uniqueID: 606252417
+    locked: 0

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aca626c97e4153640904fc9a15b776da, type: 3}
+  m_Name: PlayData
+  m_EditorClassIdentifier: 
+  maxHealth: 400
+  maxPower: 60
+  facingDirection: 1
+  groundCheckRadius: 0.3
+  wallCheckDistance: 0.7
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  movementVelocity: 11
+  jumpForce: 30
+  amountOfJumps: 1
+  jumpCoyoteTime: 0.15
+  fallMultiplier: 8
+  jumpCutMultiplier: 20
+  lightAttackDamage: 10
+  heavyAttackDamage: 20
+  lightAttakMovementForce: 1.2
+  heavyAttakMovementForce: 0.7
+  arrow: {fileID: 846994792527349238, guid: daac663d811d28e42809061b885c7204, type: 3}
+  IdleStateAnimationName: Idle
+  MoveStateAnimationName: Move
+  JumpStateAnimationName: Jump
+  JumpToTopStateAnimationName: JumpToTop
+  FallStateAnimationName: Fall
+  LandStateAnimationName: Land
+  RangedAttackStateAnimationName: RangedAttack
+  LightAttack1StateAnimationName: LightAttack1
+  LightAttack2StateAnimationName: LightAttack2
+  LightAttack3StateAnimationName: LightAttack3
+  HeavyAttack1StateAnimationName: HeavyAttack1
+  HeavyAttack2StateAnimationName: HeavyAttack2
+  HeavyAttack3StateAnimationName: HeavyAttack3
